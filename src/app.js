@@ -2,7 +2,7 @@
 const app = express();
 
 app.get("/", (req, res) => {
-  res.send("¡Hola Mundo desde DevOps CI/CD!");
+  res.send("Hola Mundo desde DevOps CI/CD!");
 });
 
 app.get("/health", (req, res) => {
